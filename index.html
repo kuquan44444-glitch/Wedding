@@ -14,7 +14,7 @@
     <meta property="og:title" content="💖 Thiệp Cưới — Thế Giang & Thảo Hiền 💖" />
     <meta
       property="og:description"
-      content="Trân trọng kính mời Quý vị đến dự tiệc cưới của Thế Giang & Thảo Hiền vào ngày 02/07/2025 ♡"
+      content="Trân trọng kính mời Quý vị đến dự tiệc cưới của Thế Giang & Thảo Hiền: nhà gái 31/01/2027, nhà trai 01/02/2027 ♡"
     />
     <meta
       property="og:image"
@@ -186,9 +186,9 @@
                     />
                   </p>
                   <h1>Thế Giang &amp; Thảo Hiền</h1>
-                  <h2>Sẽ tổ chức đám cưới vào</h2>
+                  <h2 id="wedding-side-text">Lễ Vu Quy — nhà gái, vào lúc 11:00</h2>
                   <div class="wedding-date">
-                    <span>02 Tháng 07 2025</span>
+                    <span id="wedding-date-text">31 Tháng 01 2027</span>
                   </div>
 
                   <div class="simply-countdown simply-countdown-one"></div>
@@ -264,7 +264,7 @@
                             position: relative;
                           "
                         >
-                          Tháng 07 / 2025
+                          <span id="calendar-month-text">Tháng 01 / 2027</span>
                         </caption>
                         <thead>
                           <tr>
@@ -277,53 +277,7 @@
                             <th>T.7</th>
                           </tr>
                         </thead>
-                        <tbody>
-                          <tr>
-                            <td></td>
-                            <td></td>
-                            <td>1</td>
-                            <td><div class="highlight-date">2</div></td>
-                            <td>3</td>
-                            <td>4</td>
-                            <td>5</td>
-                          </tr>
-                          <tr>
-                            <td>6</td>
-                            <td>7</td>
-                            <td>8</td>
-                            <td>9</td>
-                            <td>10</td>
-                            <td>11</td>
-                            <td>12</td>
-                          </tr>
-                          <tr>
-                            <td>13</td>
-                            <td>14</td>
-                            <td>15</td>
-                            <td>16</td>
-                            <td>17</td>
-                            <td>18</td>
-                            <td>19</td>
-                          </tr>
-                          <tr>
-                            <td>20</td>
-                            <td>21</td>
-                            <td>22</td>
-                            <td>23</td>
-                            <td>24</td>
-                            <td>25</td>
-                            <td>26</td>
-                          </tr>
-                          <tr>
-                            <td>27</td>
-                            <td>28</td>
-                            <td>29</td>
-                            <td>30</td>
-                            <td>31</td>
-                            <td></td>
-                            <td></td>
-                          </tr>
-                        </tbody>
+                        <tbody id="calendar-body"></tbody>
                       </table>
                     </div>
                   </div>
@@ -391,9 +345,9 @@
                   </div>
                 </div>
               </div> -->
-              <h3>Tại Trung Tâm Tiệc Cưới A.Dõng Palace</h3>
+              <h3 id="venue-name">Tại Nhà Văn Hóa Thôn Văn Xá</h3>
               <h4>
-                <em>64 Trần Phú, Thị Trấn Hà Lam, Thăng Bình, Quảng Nam</em>
+                <em id="venue-address">Văn Xá, Trường Phú, Quảng Trị</em>
               </h4>
             </div>
           </div>
@@ -407,8 +361,9 @@
                 />
               </div>
               <div class="desc-groom">
-                <h3>Thế Giang</h3>
-                <p>Chú rể</p>
+                <h3>Nguyễn Thế Giang</h3>
+                <p>Chú rể — Trưởng nam</p>
+                <p>Con Ông Bà Nguyễn Thế Sơn — Lê Thị Thủy<br />Đội 1, Thôn Phú Hòa, Xã Trường Phú, Tỉnh Quảng Trị</p>
               </div>
             </div>
             <p class="heart text-center fade-in-up">
@@ -423,8 +378,9 @@
                 />
               </div>
               <div class="desc-bride">
-                <h3>Thảo Hiền</h3>
-                <p>Cô dâu</p>
+                <h3>Lê Nguyễn Thảo Hiền</h3>
+                <p>Cô dâu — Quý nữ</p>
+                <p>Con Bà Nguyễn Thị Phương Thảo<br />Đội 3, Thôn Văn Xá, Xã Trường Phú, Tỉnh Quảng Trị</p>
               </div>
             </div>
           </div>
@@ -603,23 +559,7 @@
                 <div class="col-md-10 col-md-offset-1">
                   <div class="col-md-6 col-sm-6 text-center">
                     <div class="event-wrap fade-in-left">
-                      <h3>Lễ Vu Quy & Thành Hôn</h3>
-                      <div class="event-col">
-                        <i class="icon-clock"></i>
-                        <span>07:00</span>
-                        <span>10:00</span>
-                      </div>
-                      <div class="event-col">
-                        <i class="icon-calendar"></i>
-                        <span>Thứ Tư</span>
-                        <span>02-07-2025</span>
-                      </div>
-                      <p>Tổ chức tại tư gia cô dâu và chú rể</p>
-                    </div>
-                  </div>
-                  <div class="col-md-6 col-sm-6 text-center">
-                    <div class="event-wrap fade-in-right">
-                      <h3>Tiệc cưới</h3>
+                      <h3>Lễ Vu Quy — Nhà Gái</h3>
                       <div class="event-col">
                         <i class="icon-clock"></i>
                         <span>11:00</span>
@@ -627,10 +567,26 @@
                       </div>
                       <div class="event-col">
                         <i class="icon-calendar"></i>
-                        <span>Thứ Tư</span>
-                        <span>02-07-2025</span>
+                        <span>Chủ Nhật</span>
+                        <span>31-01-2027</span>
                       </div>
-                      <p>Tiệc cưới tại nhà hàng</p>
+                      <p>Nhà Văn Hóa Thôn Văn Xá, Trường Phú, Quảng Trị<br />(24/12 năm Bính Ngọ)</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6 col-sm-6 text-center">
+                    <div class="event-wrap fade-in-right">
+                      <h3>Lễ Thành Hôn — Nhà Trai</h3>
+                      <div class="event-col">
+                        <i class="icon-clock"></i>
+                        <span>11:00</span>
+                        <span>🥂 ∞</span>
+                      </div>
+                      <div class="event-col">
+                        <i class="icon-calendar"></i>
+                        <span>Thứ Hai</span>
+                        <span>01-02-2027</span>
+                      </div>
+                      <p>Nhà văn hoá thôn Phú Hoà, Đội 1, Trường Phú, Quảng Trị<br />(25/12 năm Bính Ngọ)</p>
                     </div>
                   </div>
                 </div>
@@ -645,12 +601,11 @@
         class="fh5co-bg fh5co-heading fade-in-up"
         style="padding-top: 50px; margin-bottom: 0"
       >
-        <h2 style="text-align: center; color: black">Bản đồ tới nhà hàng</h2>
+        <h2 id="map-title" style="text-align: center; color: black">Bản đồ tới nhà gái</h2>
         <div id="map-wrapper">
           <div class="map-flower top-left"></div>
           <div class="map-flower bottom-right"></div>
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3840.1920780425453!2d108.35358178413084!3d15.740974932212431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31420a0b9b9e8a43%3A0xed62ec96ca8ef73d!2zTmjDoCBow6BuZyB0aeG7h2MgY8aw4bubaSBBIETDtW5n!5e0!3m2!1svi!2s!4v1742539899592!5m2!1svi!2s"
+          <iframe id="map-frame" src="https://www.google.com/maps?q=Nh%C3%A0%20V%C4%83n%20H%C3%B3a%20Th%C3%B4n%20V%C4%83n%20X%C3%A1%2C%20V%C4%83n%20X%C3%A1%2C%20Tr%C6%B0%E1%BB%9Dng%20Ph%C3%BA%2C%20Qu%E1%BA%A3ng%20Tr%E1%BB%8B&output=embed"
             width="100%"
             height="450"
             style="border: 0"
@@ -665,7 +620,7 @@
           <a
             id="view-map-button"
             class="btn btn-outline-light btn-sm shadow rounded-pill px-3 my-2 fade-in-left"
-            href="https://maps.app.goo.gl/k2avWteQtBkDphkt5"
+            href="https://maps.app.goo.gl/rU4rAjSax4Qz975W8?g_st=ic"
             target="_blank"
           >
             <i class="fa-solid fa-map-location-dot me-2"></i> Xem Google Map
@@ -771,7 +726,7 @@
             <!-- Ảnh / QR-Code -->
             <div style="margin-bottom: 20px; text-align: center">
               <img
-                src="https://ucarecdn.com/a43b6688-d4a7-410c-8fc8-33b3c6dcdffd/-/format/auto/-/preview/3000x3000/-/quality/lighter/r1%20_1_.png"
+                src="images/thiepmoi.jpg"
                 alt="Thiệp Mừng"
                 style="max-width: 100%; height: auto; border-radius: 8px"
               />
@@ -795,30 +750,25 @@
             </div>
 
             <!-- Thông tin ngân hàng -->
-            <div class="bank" style="text-align: center; margin-bottom: 20px">
-              <img
-                src="images/stk_groom.jpg"
-                alt="QR chuyển tiền"
-                style="
-                  width: 60%;
-                  height: auto;
-                  margin-bottom: 12px;
-                "
-              />
-              <ul
-                style="
-                  list-style: none;
-                  padding: 0;
-                  margin: 0;
-                  color: #555;
-                  font-size: 1.2rem;
-                  line-height: 1.5;
-                "
-              >
-                <li><strong>Ngân hàng:</strong> BIDV</li>
-                <li><strong>Tên tài khoản:</strong> DANG MINH DUNG</li>
-                <li><strong>STK:</strong> 8854636201</li>
-              </ul>
+            <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;text-align:center;margin-bottom:20px">
+              <div class="bank" style="flex:1 1 220px;max-width:320px">
+                <h4>Chú rể</h4>
+                <img src="images/stk_groom.jpg" alt="QR mừng cưới chú rể" style="width:80%;height:auto;margin-bottom:12px" />
+                <ul style="list-style:none;padding:0;margin:0;color:#555;font-size:1.1rem;line-height:1.5">
+                  <li><strong>Ngân hàng:</strong> TPBank</li>
+                  <li><strong>Tên tài khoản:</strong> NGUYEN THE GIANG</li>
+                  <li><strong>STK:</strong> 8881 1101 998</li>
+                </ul>
+              </div>
+              <div class="bank" style="flex:1 1 220px;max-width:320px">
+                <h4>Cô dâu</h4>
+                <img src="images/stk_bride.jpg" alt="QR mừng cưới cô dâu" style="width:80%;height:auto;margin-bottom:12px" />
+                <ul style="list-style:none;padding:0;margin:0;color:#555;font-size:1.1rem;line-height:1.5">
+                  <li><strong>Ngân hàng:</strong> MB</li>
+                  <li><strong>Tên tài khoản:</strong> LE NGUYEN THAO HIEN</li>
+                  <li><strong>STK:</strong> 0000949870116</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -920,7 +870,7 @@
           <div>
             <img
               style="width: 100%; height: auto"
-              src="https://ucarecdn.com/a43b6688-d4a7-410c-8fc8-33b3c6dcdffd/-/format/auto/-/preview/3000x3000/-/quality/lighter/r1%20_1_.png"
+              src="images/thiepmoi.jpg"
             />
           </div>
           <div class="text-center dialogtitile">
@@ -936,7 +886,7 @@
               ><span style="color: #7864e8; font-size: 18px">Bank</span
               ><span>&nbsp;-&nbsp;111&nbsp;1111&nbsp;111</span>
             </div> -->
-            <img src="images/stk_groom.jpg" />
+            <img src="images/stk_groom.jpg" alt="QR chú rể" /><img src="images/stk_bride.jpg" alt="QR cô dâu" />
           </div>
           <br />
           <button
@@ -984,8 +934,7 @@
         <p>Món quà cưới bạn có thể gửi tặng gia đình tại đây</p>
 
         <div class="bank">
-          <img src="images/stk_groom.jpg" />
-          <!-- <img src="images/stk_bride.jpg" /> -->
+          <img src="images/stk_groom.jpg" alt="QR chú rể" /><img src="images/stk_bride.jpg" alt="QR cô dâu" />
         </div>
         <br />
         <button
@@ -1049,14 +998,14 @@
           content.style.display = "block";
 
           // 🔥 Pháo hoa nổ
-          confetti({
+          if (window.confetti) confetti({
             particleCount: 200,
             spread: 80,
             origin: { y: 0.6 },
           });
 
           // 🌸 Khởi động particles.js với hiệu ứng hoa rơi
-          particlesJS("particles-js", {
+          if (window.particlesJS) particlesJS("particles-js", {
             particles: {
               number: { value: 10, density: { enable: true, value_area: 800 } },
               shape: {
@@ -1086,10 +1035,76 @@
         });
       });
 
-      var d = new Date(new Date("2025-07-02 11:00:00"));
+      
+      // Hai bên mời đúng lịch của bên mình: ?ben=nhagai | ?ben=nhatrai
+      const SIDES = {
+        nhagai: {
+          label: "Lễ Vu Quy — nhà gái, vào lúc 11:00",
+          dateText: "31 Tháng 01 2027",
+          monthText: "Tháng 01 / 2027",
+          year: 2027, month: 1, day: 31, hour: 11,
+          venue: "Tại Nhà Văn Hóa Thôn Văn Xá",
+          address: "Văn Xá, Trường Phú, Quảng Trị",
+          mapTitle: "Bản đồ tới nhà gái",
+          mapEmbed: "https://www.google.com/maps?q=" + encodeURIComponent("Nhà Văn Hóa Thôn Văn Xá, Văn Xá, Trường Phú, Quảng Trị") + "&output=embed",
+          mapLink: "https://maps.app.goo.gl/rU4rAjSax4Qz975W8?g_st=ic",
+          ics: "wedding-nhagai.ics",
+          calStart: "20270131T110000", calEnd: "20270131T130000",
+          calLocation: "Nhà Văn Hóa Thôn Văn Xá, Trường Phú, Quảng Trị",
+        },
+        nhatrai: {
+          label: "Lễ Thành Hôn — nhà trai, vào lúc 11:00",
+          dateText: "01 Tháng 02 2027",
+          monthText: "Tháng 02 / 2027",
+          year: 2027, month: 2, day: 1, hour: 11,
+          venue: "Tại Nhà văn hoá thôn Phú Hoà",
+          address: "Đội 1, Thôn Phú Hòa, Trường Phú, Quảng Trị",
+          mapTitle: "Bản đồ tới nhà trai",
+          mapEmbed: "https://www.google.com/maps?q=" + encodeURIComponent("Nhà văn hoá thôn Phú Hoà, Đội 1, Trường Phú, Quảng Trị") + "&output=embed",
+          mapLink: "https://maps.app.goo.gl/meGLtPrVoeQhewYY8?g_st=ic",
+          ics: "wedding-nhatrai.ics",
+          calStart: "20270201T110000", calEnd: "20270201T130000",
+          calLocation: "Nhà văn hoá thôn Phú Hoà, Đội 1, Trường Phú, Quảng Trị",
+        },
+      };
+      const benParam = new URLSearchParams(window.location.search).get("ben");
+      const SIDE = SIDES[benParam] || SIDES.nhagai;
+      window.__WEDDING_SIDE__ = SIDE;
+      (function applySide() {
+        const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+        set("wedding-side-text", SIDE.label);
+        set("wedding-date-text", SIDE.dateText);
+        set("calendar-month-text", SIDE.monthText);
+        set("venue-name", SIDE.venue);
+        set("venue-address", SIDE.address);
+        set("map-title", SIDE.mapTitle);
+        const frame = document.getElementById("map-frame");
+        if (frame) frame.src = SIDE.mapEmbed;
+        const btn = document.getElementById("view-map-button");
+        if (btn) btn.href = SIDE.mapLink;
+        const guestType = document.getElementById("guest-types");
+        if (guestType) guestType.value = benParam === "nhatrai" ? "0" : "1";
+        // Lịch tháng, tô ngày cưới
+        const body = document.getElementById("calendar-body");
+        if (body) {
+          const first = new Date(SIDE.year, SIDE.month - 1, 1).getDay();
+          const days = new Date(SIDE.year, SIDE.month, 0).getDate();
+          let html = "", cell = 0;
+          for (let dnum = 1 - first; dnum <= days; dnum++) {
+            if (cell % 7 === 0) html += "<tr>";
+            html += "<td>" + (dnum >= 1 ? (dnum === SIDE.day ? '<div class="highlight-date">' + dnum + "</div>" : dnum) : "") + "</td>";
+            cell++;
+            if (cell % 7 === 0) html += "</tr>";
+          }
+          if (cell % 7 !== 0) html += "</tr>";
+          body.innerHTML = html;
+        }
+      })();
+
+      var d = new Date(SIDE.year, SIDE.month - 1, SIDE.day, SIDE.hour, 0, 0);
 
       gallery = [];
-      for (let n = 1; n <= 2; n++) {
+      for (let n = 1; n <= 10; n++) {
         gallery.push(`images/gallery-${n}.jpg`);
       }
 
@@ -1114,21 +1129,8 @@
             showAlertPopup();
             return;
           }
-
-          fetch(
-            "https://script.google.com/macros/s/AKfycbxUJBxDmKevkfg7kCm8eevUYhdC5J0gTVwZ6L5kgMi_j7mkMI1h3Jtw87HWGSg29a59wg/exec",
-            {
-              method: "POST",
-              headers: { "Content-Type": "application/x-www-form-urlencoded" },
-              body: new URLSearchParams({
-                name: guest_name,
-                type: guest_type,
-                attend: "1",
-              }),
-            }
-          );
-
-          $("#name").val("");
+          try { localStorage.setItem("rsvp-" + Date.now(), JSON.stringify({name: guest_name, type: guest_type, ben: benParam || "nhagai"})); } catch (e) {}
+$("#name").val("");
           document.getElementById("myModalYes").style.display = "flex";
         });
 
@@ -1141,21 +1143,8 @@
             showAlertPopup();
             return;
           }
-
-          fetch(
-            "https://script.google.com/macros/s/AKfycbxUJBxDmKevkfg7kCm8eevUYhdC5J0gTVwZ6L5kgMi_j7mkMI1h3Jtw87HWGSg29a59wg/exec",
-            {
-              method: "POST",
-              headers: { "Content-Type": "application/x-www-form-urlencoded" },
-              body: new URLSearchParams({
-                name: guest_name,
-                type: guest_type,
-                attend: "0",
-              }),
-            }
-          );
-
-          $("#name").val("");
+          try { localStorage.setItem("rsvp-" + Date.now(), JSON.stringify({name: guest_name, type: guest_type, ben: benParam || "nhagai"})); } catch (e) {}
+$("#name").val("");
           document.getElementById("myModal").style.display = "flex";
         });
 
@@ -1337,15 +1326,17 @@
       }
 
       function handleCalendarClick() {
+        const s = window.__WEDDING_SIDE__;
         if (isiOS()) {
-          // iPhone hoặc Mac → tải file .ics
-          window.location.href = "wedding.ics";
+          window.location.href = s.ics;
         } else {
-          // Android hoặc PC → mở Google Calendar
-          window.open(
-            "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Đám%20Cưới%20Thế%20Giang%20%26%20Thảo%20Hiền&dates=20250702T103000/20250702T123000&details=Thế%20Giang%20%26%20Thảo%20Hiền%20hân%20hoan%20kính%20mời%20bạn%20đến%20chung%20vui%20cùng%20gia%20đình%20trong%20ngày%20trọng%20đại%20của%20chúng%20mình.&location=Trung%20Tâm%20Tiệc%20Cưới%20A.Dõng%20Palace%2C%2064%20Trần%20Phú%2C%20Hà%20Lam%2C%20Thăng%20Bình&ctz=Asia/Ho_Chi_Minh",
-            "_blank"
-          );
+          const url = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+            + "&text=" + encodeURIComponent("Đám Cưới Thế Giang & Thảo Hiền")
+            + "&dates=" + s.calStart + "/" + s.calEnd
+            + "&details=" + encodeURIComponent("Thế Giang & Thảo Hiền hân hoan kính mời bạn đến chung vui cùng gia đình trong ngày trọng đại của chúng mình.")
+            + "&location=" + encodeURIComponent(s.calLocation)
+            + "&ctz=Asia/Ho_Chi_Minh";
+          window.open(url, "_blank");
         }
       }
     </script>

@@ -2061,6 +2061,8 @@ select option {
   font-family: sans-serif;
   background-color: #ffffff;
   background-image: url("../images/intro_bg.jpg");
+  background-size: cover;
+  background-position: center;
 }
 
 .my-bg #page {

@@ -8,7 +8,7 @@ export default function handler(req, res) {
   <head>
     <meta charset="UTF-8">
     <meta property="og:title" content="💖 Thiệp Cưới Online — Thế Giang & Thảo Hiền 💖 • 💌 Gửi: ${decodedName}" />
-    <meta property="og:description" content="Trân trọng kính mời ${decodedName} đến dự tiệc cưới của Thế Giang & Thảo Hiền vào ngày 02/07/2025 ♡ ... ⏯️ NHẤN để xem thêm" />
+    <meta property="og:description" content="Trân trọng kính mời ${decodedName} đến dự tiệc cưới của Thế Giang & Thảo Hiền vào ngày 31/01/2027 (nhà gái) và 01/02/2027 (nhà trai) ♡ ... ⏯️ NHẤN để xem thêm" />
     <meta property="og:image" content="https://thegiangthaohien.pages.dev/images/thiepmoi.jpg" />
     <meta property="og:url" content="https://thegiangthaohien.pages.dev/og?name=${name}" />
     <meta property="og:type" content="website" />
