@@ -53,7 +53,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/css/owl.theme.default.min.css" />
 
     <!-- Theme style  -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@923b343b97fbc26054256f38f59ae39260733b61/css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@cd77d7aa098855b978abe012075a6192e929f7a4/css/style.css" />
 
     <!-- Modernizr JS -->
     <script src="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/js/modernizr-2.6.2.min.js"></script>
@@ -133,6 +133,11 @@
     <audio id="music" loop preload="auto">
       <source src="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/beautifulinwhite.mp3" type="audio/mpeg" />
     </audio>
+    <button id="music-toggle" type="button" aria-label="Tắt nhạc" title="Tắt nhạc" onclick="toggleMusic()">
+      <span class="music-disc"><span class="music-note">&#9835;</span></span>
+      <span class="music-bars"><i></i><i></i><i></i></span>
+      <span class="music-label">Tắt nhạc</span>
+    </button>
     <div id="page">
       <nav class="fh5co-nav" role="navigation">
         <div class="container">
@@ -752,7 +757,7 @@
             <!-- Thông tin ngân hàng -->
             <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;text-align:center;margin-bottom:20px">
               <div class="bank" style="flex:1 1 220px;max-width:320px">
-                <h4>Chú rể</h4>
+                <h4>Chú rể — Nguyễn Thế Giang</h4>
                 <img src="images/stk_groom.jpg" alt="QR mừng cưới chú rể" style="width:80%;height:auto;margin-bottom:12px" />
                 <ul style="list-style:none;padding:0;margin:0;color:#555;font-size:1.1rem;line-height:1.5">
                   <li><strong>Ngân hàng:</strong> TPBank</li>
@@ -761,7 +766,7 @@
                 </ul>
               </div>
               <div class="bank" style="flex:1 1 220px;max-width:320px">
-                <h4>Cô dâu</h4>
+                <h4>Cô dâu — Lê Nguyễn Thảo Hiền</h4>
                 <img src="images/stk_bride.jpg" alt="QR mừng cưới cô dâu" style="width:80%;height:auto;margin-bottom:12px" />
                 <ul style="list-style:none;padding:0;margin:0;color:#555;font-size:1.1rem;line-height:1.5">
                   <li><strong>Ngân hàng:</strong> MB</li>
@@ -877,16 +882,25 @@
             <h3>Mừng cưới đến cô dâu và chú rể</h3>
             <h5>*Của chồng công vợ - Tuy hai mà một, tuy một mà hai*</h5>
           </div>
-          <div class="bank">
-            <!-- <span><b>ĐANG MINH DUNG</b></span
-            ><br />
-            <div>
-              <span style="color: #4f3fa9; font-weight: bold; font-size: 19px"
-                >TECHCOM</span
-              ><span style="color: #7864e8; font-size: 18px">Bank</span
-              ><span>&nbsp;-&nbsp;111&nbsp;1111&nbsp;111</span>
-            </div> -->
-            <img src="images/stk_groom.jpg" alt="QR chú rể" /><img src="images/stk_bride.jpg" alt="QR cô dâu" />
+          <div class="bank qr-separated">
+            <div class="qr-card qr-groom">
+              <h4>Chú rể — Nguyễn Thế Giang</h4>
+              <p class="qr-name">Nguyễn Thế Giang</p>
+              <img src="images/stk_groom.jpg" alt="QR mừng cưới chú rể Nguyễn Thế Giang" />
+              <p class="qr-bank">TPBank</p>
+              <p class="qr-account">NGUYEN THE GIANG</p>
+              <p class="qr-stk">STK: <strong>8881 1101 998</strong></p>
+              <button type="button" class="qr-copy" onclick="copyStk('88811101998', this)">Sao chép STK chú rể</button>
+            </div>
+            <div class="qr-card qr-bride">
+              <h4>Cô dâu — Lê Nguyễn Thảo Hiền</h4>
+              <p class="qr-name">Lê Nguyễn Thảo Hiền</p>
+              <img src="images/stk_bride.jpg" alt="QR mừng cưới cô dâu Lê Nguyễn Thảo Hiền" />
+              <p class="qr-bank">MB Bank</p>
+              <p class="qr-account">LE NGUYEN THAO HIEN</p>
+              <p class="qr-stk">STK: <strong>0000949870116</strong></p>
+              <button type="button" class="qr-copy" onclick="copyStk('0000949870116', this)">Sao chép STK cô dâu</button>
+            </div>
           </div>
           <br />
           <button
@@ -933,8 +947,21 @@
         <p>Thật đáng tiếc khi bạn không thể tới dự tiệc</p>
         <p>Món quà cưới bạn có thể gửi tặng gia đình tại đây</p>
 
-        <div class="bank">
-          <img src="images/stk_groom.jpg" alt="QR chú rể" /><img src="images/stk_bride.jpg" alt="QR cô dâu" />
+        <div class="bank qr-separated">
+          <div class="qr-card qr-groom">
+            <h4>Chú rể</h4>
+            <p class="qr-name">Nguyễn Thế Giang</p>
+            <img src="images/stk_groom.jpg" alt="QR mừng cưới chú rể Nguyễn Thế Giang" />
+            <p class="qr-bank">TPBank</p>
+            <p class="qr-stk">STK: <strong>8881 1101 998</strong></p>
+          </div>
+          <div class="qr-card qr-bride">
+            <h4>Cô dâu</h4>
+            <p class="qr-name">Lê Nguyễn Thảo Hiền</p>
+            <img src="images/stk_bride.jpg" alt="QR mừng cưới cô dâu Lê Nguyễn Thảo Hiền" />
+            <p class="qr-bank">MB Bank</p>
+            <p class="qr-stk">STK: <strong>0000949870116</strong></p>
+          </div>
         </div>
         <br />
         <button
@@ -991,6 +1018,24 @@
       const music = document.getElementById("music");
       const bg = document.getElementsByClassName("my-bg")[0];
       music.volume = 0.3;
+      const musicToggle = document.getElementById("music-toggle");
+      function syncMusicButton() {
+        const playing = !music.paused;
+        musicToggle.classList.toggle("playing", playing);
+        musicToggle.querySelector(".music-label").textContent = playing ? "Tắt nhạc" : "Bật nhạc";
+        musicToggle.setAttribute("aria-label", playing ? "Tắt nhạc" : "Bật nhạc");
+        musicToggle.title = playing ? "Tắt nhạc" : "Bật nhạc";
+      }
+      function toggleMusic() {
+        if (music.paused) { music.play().catch(function () {}); } else { music.pause(); }
+      }
+      music.addEventListener("play", syncMusicButton);
+      music.addEventListener("pause", syncMusicButton);
+      syncMusicButton();
+      function copyStk(stk, btn) {
+        const done = function () { const old = btn.textContent; btn.textContent = "Đã sao chép"; setTimeout(function () { btn.textContent = old; }, 1600); };
+        if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(stk).then(done).catch(done); } else { done(); }
+      }
 
       startbtn.addEventListener("click", () => {
         bg.style.display = "none";
