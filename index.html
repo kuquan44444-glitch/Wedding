@@ -1228,6 +1228,8 @@ $("#name").val("");
       }
 
       function preventDefault(e) {
+        // Cho kéo cuộn bên trong hộp QR / hộp thoại, chỉ khóa cuộn trang nền
+        if (e.target.closest && e.target.closest("#popupQR .content, .popup-modal-content")) return;
         e.preventDefault();
       }
     </script>
