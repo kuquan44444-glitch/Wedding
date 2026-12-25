@@ -53,7 +53,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/css/owl.theme.default.min.css" />
 
     <!-- Theme style  -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@cd77d7aa098855b978abe012075a6192e929f7a4/css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@1f7d7e0c459fefaac71ba6f4e567ce1d4a833112/css/style.css" />
 
     <!-- Modernizr JS -->
     <script src="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/js/modernizr-2.6.2.min.js"></script>
@@ -136,7 +136,6 @@
     <button id="music-toggle" type="button" aria-label="Tắt nhạc" title="Tắt nhạc" onclick="toggleMusic()">
       <span class="music-disc"><span class="music-note">&#9835;</span></span>
       <span class="music-bars"><i></i><i></i><i></i></span>
-      <span class="music-label">Tắt nhạc</span>
     </button>
     <div id="page">
       <nav class="fh5co-nav" role="navigation">
@@ -1022,7 +1021,6 @@
       function syncMusicButton() {
         const playing = !music.paused;
         musicToggle.classList.toggle("playing", playing);
-        musicToggle.querySelector(".music-label").textContent = playing ? "Tắt nhạc" : "Bật nhạc";
         musicToggle.setAttribute("aria-label", playing ? "Tắt nhạc" : "Bật nhạc");
         musicToggle.title = playing ? "Tắt nhạc" : "Bật nhạc";
       }
