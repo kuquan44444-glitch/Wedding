@@ -53,7 +53,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/css/owl.theme.default.min.css" />
 
     <!-- Theme style  -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@d5a3581966d1eacbd634b031552608fbb5c82077/css/style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@f4f060586d144dc1ac504dde42933c5e26b90698/css/style.css" />
 
     <!-- Modernizr JS -->
     <script src="https://cdn.jsdelivr.net/gh/kuquan44444-glitch/Wedding@thegiangthaohien-google/js/modernizr-2.6.2.min.js"></script>
@@ -1037,6 +1037,7 @@
       }
 
       startbtn.addEventListener("click", () => {
+        document.body.classList.add("envelope-open");
         bg.style.display = "none";
         music.play().then(() => {
           content.style.display = "block";
