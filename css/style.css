@@ -2353,3 +2353,43 @@ select option {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-7px); }
 }
+
+/* Ba nút nổi thẳng hàng góc phải: nhạc tròn trên, bì QR giữa, lên đầu trang dưới */
+#music-toggle {
+  width: 54px;
+  height: 54px;
+  right: 16px;
+  bottom: calc(202px + env(safe-area-inset-bottom, 0px));
+  border-radius: 50%;
+  padding: 0;
+  justify-content: center;
+}
+#music-toggle .music-disc { width: 40px; height: 40px; }
+#music-toggle .music-bars {
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 10px;
+}
+#call-to-donate {
+  right: 6px !important;
+  bottom: 76px !important;
+}
+.gototop { right: 18px; bottom: 18px; }
+.gototop a { border-radius: 50%; }
+/* Hộp bì QR: kéo cuộn xem cô dâu ở dưới */
+#popupQR .content {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+}
+.qr-scroll-hint {
+  text-align: center;
+  color: #d1456e;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  animation: musicFloat 1.8s ease-in-out infinite;
+}
+#popupQR .card > div > img { max-height: 110px; }
+.qr-card img { width: 210px; }
