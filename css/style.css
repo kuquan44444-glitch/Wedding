@@ -2263,3 +2263,6 @@ select option {
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
+/* Mục mừng cưới trong trang: mỗi cột xếp dọc, chỉ hộp popup mới xếp hai QR cạnh nhau */
+.bank { flex-direction: column; }
+#popupQR .bank, #myModal .bank { flex-direction: row; }
