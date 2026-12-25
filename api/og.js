@@ -7,10 +7,10 @@ export default function handler(req, res) {
 <html lang="vi">
   <head>
     <meta charset="UTF-8">
-    <meta property="og:title" content="💖 Thiệp Cưới Online — Dũng & Mỹ 💖 • 💌 Gửi: ${decodedName}" />
-    <meta property="og:description" content="Trân trọng kính mời ${decodedName} đến dự tiệc cưới của Dũng & Mỹ vào ngày 02/07/2025 ♡ ... ⏯️ NHẤN để xem thêm" />
-    <meta property="og:image" content="https://dungmywedding.vercel.app/images/thiepmoi.jpg" />
-    <meta property="og:url" content="https://dungmywedding.vercel.app/og?name=${name}" />
+    <meta property="og:title" content="💖 Thiệp Cưới Online — Thế Giang & Thảo Hiền 💖 • 💌 Gửi: ${decodedName}" />
+    <meta property="og:description" content="Trân trọng kính mời ${decodedName} đến dự tiệc cưới của Thế Giang & Thảo Hiền vào ngày 02/07/2025 ♡ ... ⏯️ NHẤN để xem thêm" />
+    <meta property="og:image" content="https://thegiangthaohien.pages.dev/images/thiepmoi.jpg" />
+    <meta property="og:url" content="https://thegiangthaohien.pages.dev/og?name=${name}" />
     <meta property="og:type" content="website" />
     <meta http-equiv="refresh" content="0; url=/?name=${name}" />
     <style>
