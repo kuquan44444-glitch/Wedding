@@ -1148,6 +1148,7 @@ $("#name").val("");
       function showLightBox() {
         var lightbox = new FsLightbox();
         lightbox.props.sources = gallery;
+        lightbox.props.types = gallery.map(function () { return "image"; });
         lightbox.open();
       }
 
