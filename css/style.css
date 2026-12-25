@@ -2393,3 +2393,8 @@ select option {
 }
 #popupQR .card > div > img { max-height: 110px; }
 .qr-card img { width: 210px; }
+
+/* Mới vào web chưa mở thiệp: ẩn nút nhạc và bì QR, mở thiệp mới hiện */
+#music-toggle, #call-to-donate { display: none !important; }
+body.envelope-open #music-toggle { display: flex !important; }
+body.envelope-open #call-to-donate { display: block !important; }
