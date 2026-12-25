@@ -2310,8 +2310,8 @@ select option {
 /* Nút nhạc nổi */
 #music-toggle {
   position: fixed;
-  left: 14px;
-  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  right: 14px;
+  bottom: calc(158px + env(safe-area-inset-bottom, 0px));
   z-index: 10006;
   display: flex;
   align-items: center;
