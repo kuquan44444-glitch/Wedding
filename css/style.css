@@ -2221,3 +2221,45 @@ select option {
   transform: translateY(-50px);
   transition-delay: 0.5s;
 }
+
+/* Hộp mừng cưới vừa màn hình điện thoại: hai QR cạnh nhau, hộp cuộn được, nút đóng luôn thấy */
+#popupQR .content {
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+#popupQR .card { padding: 14px; }
+#popupQR .close-btn {
+  position: sticky;
+  top: 0;
+  align-self: flex-end;
+  z-index: 2;
+  background: #fff;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+}
+#popupQR .card > div > img {
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+#popupQR .dialogtitile { margin: 10px 0 6px; }
+#popupQR .bank, .popup-modal .bank {
+  flex-direction: row;
+  gap: 10px;
+  align-items: flex-start;
+}
+#popupQR .bank > img, .popup-modal .bank > img {
+  width: calc(50% - 5px);
+  max-width: none;
+  max-height: none;
+  height: auto;
+}
+.popup-modal-content {
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}

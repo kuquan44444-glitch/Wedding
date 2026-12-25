@@ -1036,7 +1036,7 @@
       });
 
       
-      // Hai bên mời đúng lịch của bên mình: ?ben=nhagai | ?ben=nhatrai
+      // Hai bên mời đúng lịch của bên mình: /nhagai | /nhatrai (link cũ ?ben= vẫn mở đúng bên)
       const SIDES = {
         nhagai: {
           label: "Lễ Vu Quy — nhà gái, vào lúc 11:00",
@@ -1067,7 +1067,7 @@
           calLocation: "Nhà văn hoá thôn Phú Hoà, Đội 1, Trường Phú, Quảng Trị",
         },
       };
-      const benParam = new URLSearchParams(window.location.search).get("ben");
+      const benParam = new URLSearchParams(window.location.search).get("ben") || (window.location.pathname.indexOf("nhatrai") > -1 ? "nhatrai" : window.location.pathname.indexOf("nhagai") > -1 ? "nhagai" : null);
       const SIDE = SIDES[benParam] || SIDES.nhagai;
       window.__WEDDING_SIDE__ = SIDE;
       (function applySide() {
