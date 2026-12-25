@@ -2318,7 +2318,7 @@ select option {
   gap: 8px;
   border: 0;
   border-radius: 999px;
-  padding: 7px 14px 7px 7px;
+  padding: 7px 12px 7px 7px;
   background: linear-gradient(135deg, rgba(241,78,149,.95), rgba(209,69,110,.95));
   color: #fff;
   font-size: 13px;
